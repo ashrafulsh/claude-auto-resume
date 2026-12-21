@@ -11,7 +11,7 @@
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/v/ashraful.claude-auto-resume?label=Marketplace&color=D97757" alt="Marketplace version"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/i/ashraful.claude-auto-resume?label=Installs&color=D97757" alt="Installs"></a>
   <img alt="VS Code ^1.94" src="https://img.shields.io/badge/VS%20Code-%5E1.94-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white">
-  <a href="https://github.com/Srabon444/claude-auto-resume/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/claude-auto-resume?style=flat-square&label=release"></a>
+  <a href="https://github.com/ashrafulsh/claude-auto-resume/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ashrafulsh/claude-auto-resume?style=flat-square&label=release"></a>
   <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-7a3520?style=flat-square"></a>
 </p>
 
@@ -29,7 +29,7 @@
 ## Install
 
 1. Install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume), or open **Extensions** (`Ctrl+Shift+X`), search **Claude Auto-Resume** and click **Install**.
-   Prefer a file? Download the `.vsix` from [Releases](https://github.com/Srabon444/claude-auto-resume/releases/latest), then **Extensions** → `⋯` → **Install from VSIX…**.
+   Prefer a file? Download the `.vsix` from [Releases](https://github.com/ashrafulsh/claude-auto-resume/releases/latest), then **Extensions** → `⋯` → **Install from VSIX…**.
 2. The **Claude Code** extension must be installed too.
 3. Set up key sending once (needed to press Enter in the chat):
 
